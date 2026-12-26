@@ -38,16 +38,22 @@ The default style uses everyday English, direct opinions and explanations that g
 
 For graded work, start with your own draft. The skill supports planning, feedback and light editing. Follow your school’s rules on AI assistance and check the final wording against your notes. No prompt can guarantee a particular AI detector result.
 
-Remove names, student numbers, school details and private experiences before sharing a sample. The examples included here are illustrative. This repository contains no private drafts, class records or detector reports.
+Remove names, student numbers, school details and private experiences before sharing a sample. The installable skill uses fictional examples. The archive also contains edited first-person writing, interview responses and generated test pieces. Names and identifying details have been redacted. These changes do not guarantee anonymity.
 
-## Supporting materials
+## Project archive
 
-- [Development log](log.md) covers the main changes from the first experiments through the 1.11 draft, including aggregate results and limitations.
-- [Research notes](research.md) collect background reading and links to public sources. These are archived notes and have not been independently verified.
-- [Interview prompts](interview.md) help you adapt the skill to your own writing. Keep your answers private.
-- [Editing exercises](tests/README.md) let you check whether an edit preserves facts, uncertainty and tone.
+The main [installation copy](a-level-students-humanizer/SKILL.md) works on its own. The [original 1.11 draft](skill/human/SKILL.md) preserves the longer set of patterns and writing examples used during development. Choose one version when installing.
 
-The current skill takes priority over earlier experiments. This public edition omits raw logs, personal examples, voice profiles and individual test records.
+| Material | What to look for |
+| --- | --- |
+| [AI signs](ai-signs.md) and [detector reports](detector-reports.md) | Compare the checklist with the actual sentences and labels. |
+| [Human writing comparisons](human-writing.md) and [research](research.md) | Sources, measurements and limitations behind the experiments. |
+| [Detailed change log](log.md), [milestones](docs/milestones.md) and [plan](plan.md) | Follow the experiments by version and see which ideas were dropped. |
+| [Voice profile](voice.md), [interview](interview.md) and [sentence patterns](sentence-shapes.md) | See how the original writing preferences were identified. Use the [blank prompts](docs/prompts.md) to create your own profile. |
+| [Ten editing samples](samples.md) | Compare initial text and two editing passes. |
+| [All tests](tests/) | Browse the two early rounds, real draft comparisons, benchmarks, generated samples and pattern checks. |
+
+The archive includes unsuccessful experiments. Some examples are fictional and some are personal accounts. Historical detector scores refer to the original wording before privacy edits. They do not establish authorship or predict how a new draft will score.
 
 ## Optional word checker
 

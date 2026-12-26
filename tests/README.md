@@ -1,4 +1,15 @@
-# Editing exercises
+# Test archive
+
+Start with [round 1](round-1.md) and [round 2](round-2.md) for early comparisons. The [development log](../log.md) explains the test numbers and results.
+
+- [Real drafts and light edits](real/) and [practice texts](practice/)
+- [Benchmark comparisons](benchmark/) and [detector checks](detector-check/)
+- [Pattern checks](pattern-check/) and [humanizer comparisons](humanizer/)
+- [Version 1.4 samples](samples-1.4/all-10.md) and [version 1.5 samples](samples-1.5/all-10.md)
+
+The combined sample files repeat the individual texts for easier reading. Names and identifying details have been edited. Keep these examples separate from your own biographical information.
+
+## Editing exercises
 
 These synthetic checks cover common problems from the project tests. They contain no source drafts. Try editing each line before reading the check.
 
