@@ -39,3 +39,23 @@ The default style uses everyday English, direct opinions and explanations that g
 For graded work, start with your own draft. The skill supports planning, feedback and light editing. Follow your school’s rules on AI assistance and check the final wording against your notes. No prompt can guarantee a particular AI detector result.
 
 Remove names, student numbers, school details and private experiences before sharing a sample. The examples included here are illustrative. This repository contains no private drafts, class records or detector reports.
+
+## Supporting materials
+
+- [Development log](log.md) covers the main changes from the first experiments through the 1.11 draft, including aggregate results and limitations.
+- [Research notes](research.md) collect background reading and links to public sources. These are archived notes and have not been independently verified.
+- [Interview prompts](interview.md) help you adapt the skill to your own writing. Keep your answers private.
+- [Editing exercises](tests/README.md) let you check whether an edit preserves facts, uncertainty and tone.
+
+The current skill takes priority over earlier experiments. This public edition omits raw logs, personal examples, voice profiles and individual test records.
+
+## Optional word checker
+
+
+With Python 3 installed, run this from the repository root.
+
+```sh
+python3 tools/check_words.py tests/README.md
+```
+
+Replace the example path with a plain text or Markdown file. The script runs locally and uses the included 20,000-word SUBTLEX-US subtitle frequency list. By default it flags words outside the first 5,000. Pass a different cutoff as a second argument to adjust it. Keep technical terms and words that fit your voice.
