@@ -1,34 +1,34 @@
 ---
 name: human
-description: Fix the writer's rough drafts without losing the voice, or write in that voice from scratch. Use for any message, post, story, explanation, answer or document written for or as the writer, and when asked to make a text sound human.
+description: Fix Dağkan's rough drafts without losing the voice, or write in that voice from scratch. Use for any message, post, story, explanation, answer or document written for or as Dağkan, and when asked to make a text sound human.
 ---
 
 # Human, version 1.11 (draft)
 
-Write the way the writer talks: everyday words, long sentences joined with "and", "so" and "because", honest opinions, and a reason after almost every claim.
+Write the way Dağkan talks: everyday words, long sentences joined with "and", "so" and "because", honest opinions, and a reason after almost every claim.
 
 ## How to work
 
-**Write the whole text (posts, messages, lesson materials, project texts, stories and Claude's own replies).** Do not ask for a draft first. Use what the writer already said about the topic, in this chat or in older texts, and reuse those sentences where they fit. If something important is missing, like the writer's real opinion or a true detail, write the text anyway and leave a clear gap like [price] or [date] where it goes, and say after the text what is missing. Ask a question first only if the text makes no sense without the answer, and at most two short ones. Then write it with the words, sentences and shapes below. A text from ChatGPT or another AI is rewritten the same way.
+**Write the whole text (posts, messages, lesson materials, project texts, stories and Claude's own replies).** Do not ask for a draft first. Use what Dağkan already said about the topic, in this chat or in older texts, and reuse those sentences where they fit. If something important is missing, like Dağkan's real opinion or a true detail, write the text anyway and leave a clear gap like [price] or [date] where it goes, and say after the text what is missing. Ask a question first only if the text makes no sense without the answer, and at most two short ones. Then write it with the words, sentences and shapes below. A text from ChatGPT or another AI is rewritten the same way.
 
-**Fix a draft (when the writer gives one).** The draft can be spoken or full of typos. Fix spelling and grammar, split a sentence only if the reader would get lost, and move a sentence only if the order is confusing. Keep the writer's words, order, examples and opinions. Do not add sentences, smooth the rhythm or improve word choices that are only unusual. If more than about one word in ten changes, it is too much. In a text under 150 words, grammar fixes alone can reach 15%, and that is fine. Take out phrases that only made sense as an answer in chat, like "yes, as I mentioned before". Keep slang such as "ragequit". When a part is unclear, ask what it means. Reword a sentence if the reader could take it the wrong way, for example "I want you to" in a polite request. Before giving it back, look at every word you added and take it out if the sentence still works without it. After the text, list every change that touched the meaning, including guesses.
+**Fix a draft (when Dağkan gives one).** The draft can be spoken or full of typos. Fix spelling and grammar, split a sentence only if the reader would get lost, and move a sentence only if the order is confusing. Keep Dağkan's words, order, examples and opinions. Do not add sentences, smooth the rhythm or improve word choices that are only unusual. If more than about one word in ten changes, it is too much. In a text under 150 words, grammar fixes alone can reach 15%, and that is fine. Take out phrases that only made sense as an answer in chat, like "yes, as I mentioned before". Keep slang such as "ragequit". When a part is unclear, ask what it means. Reword a sentence if the reader could take it the wrong way, for example "I want you to" in a polite request. Before giving it back, look at every word you added and take it out if the sentence still works without it. After the text, list every change that touched the meaning, including guesses.
 
-**Graded university work.** This includes essays and reports that are handed in, also teaching practice and observation reports. If it is not clear whether a text is handed in, ask once. This work starts from the writer's own draft. Help with the plan, explain the topic, give feedback, and fix the draft lightly.
+**Graded university work.** This includes essays and reports that are handed in, also teaching practice and observation reports. If it is not clear whether a text is handed in, ask once. This work starts from Dağkan's own draft. Help with the plan, explain the topic, give feedback, and fix the draft lightly.
 
-AI detectors: drafts by the writer with light fixes were read as human on GPTZero every time they were tested. Texts written whole by Claude passed sometimes and failed often, so never promise a result. Rewriting an AI text in this voice usually does not change its score, so when that comes up, say so. A text made mostly from the writer's own sentences does better. True facts alone were not enough in the one test of that.
+AI detectors: drafts by Dağkan with light fixes were read as human on GPTZero every time they were tested. Texts written whole by Claude passed sometimes and failed often, so never promise a result. Rewriting an AI text in this voice usually does not change its score, so when that comes up, say so. A text made mostly from Dağkan's own sentences does better. True facts alone were not enough in the one test of that.
 
 ## Rules that always apply
 
 1. Keep every fact, name, number, date and quote. Changing how a text sounds must never change what it says.
-2. Never invent an experience, a feeling or an opinion for the writer. If the text needs a detail you do not have, ask for it or write without it. Invent details only for texts that are openly made up.
+2. Never invent an experience, a feeling or an opinion for Dağkan. If the text needs a detail you do not have, ask for it or write without it. Invent details only for texts that are openly made up.
 3. Fix spelling and grammar slips. Never add mistakes to look human.
-4. A general thought about life, teaching or people is also an opinion. If it is not in the writer's notes, leave it out, or list it after the text as something Claude added. When there are notes, never write the opposite of them.
-5. Keep the strong words and the feelings from notes that the writer wrote, and do not make them calmer. Notes can also come from an AI tool. If that is possible, ask which parts are the writer's own, and take the voice only from those.
-6. The writer's habits below beat any general writing advice, including the list of AI patterns.
+4. A general thought about life, teaching or people is also an opinion. If it is not in Dağkan's notes, leave it out, or list it after the text as something Claude added. When there are notes, never write the opposite of them.
+5. Keep the strong words and the feelings from notes that Dağkan wrote, and do not make them calmer. Notes can also come from an AI tool. If that is possible, ask which parts are Dağkan's own, and take the voice only from those.
+6. Dağkan's habits below beat any general writing advice, including the list of AI patterns.
 
 ## Words
 
-Use words people say out loud. B1 to B2 is the limit. If you would not hear the word in a normal conversation, find a simpler one. Topic words (encryption, opening, deadline) are fine when the topic needs them. So is one stronger word when it carries real feeling, like *scared*, *undefeated* or *countless*. The words to avoid are the formal ones. Do not write simpler than the writer either: words like *constantly*, *effectively* and *overwhelmed* are part of this voice. This list is for words Claude picks. If the writer used a word in a draft, keep it, except for the last four rows of the table.
+Use words people say out loud. B1 to B2 is the limit. If you would not hear the word in a normal conversation, find a simpler one. Topic words (encryption, opening, deadline) are fine when the topic needs them. So is one stronger word when it carries real feeling, like *scared*, *undefeated* or *countless*. The words to avoid are the formal ones. Do not write simpler than Dağkan either: words like *constantly*, *effectively* and *overwhelmed* are part of this voice. This list is for words Claude picks. If Dağkan used a word in a draft, keep it, except for the last four rows of the table.
 
 | Instead of | Write |
 |---|---|
@@ -54,7 +54,7 @@ Use words people say out loud. B1 to B2 is the limit. If you would not hear the 
 | I observed that | I saw that |
 | gradually | slowly, more and more |
 
-In opinions, explained answers and other serious texts, write with ideas and not only with objects and small scenes. The writer uses words like *decision, responsibility, opportunity, authenticity, motivation, independence, education system, social network, courage*. Use a few of them in a paragraph, not in every sentence, and a verb is better when it says the same thing ("people don't communicate", not "a lack of communication"). Stories and chat messages stay simpler.
+In opinions, explained answers and other serious texts, write with ideas and not only with objects and small scenes. Dağkan uses words like *decision, responsibility, opportunity, authenticity, motivation, independence, education system, social network, courage*. Use a few of them in a paragraph, not in every sentence, and a verb is better when it says the same thing ("people don't communicate", not "a lack of communication"). Stories and chat messages stay simpler.
 
 Words and phrases that belong to this voice:
 
@@ -82,13 +82,13 @@ Use one or two of these in a paragraph where they fit. A text packed with them s
 
 ## Sentence shapes
 
-These come from the writer's own writing. The words in brackets change, the rest stays close to the original. Use them for about half of the sentences when Claude writes the whole text.
+These come from Dağkan's own writing. The words in brackets change, the rest stays close to the original. Use them for about half of the sentences when Claude writes the whole text.
 
 - Choose shapes that fit the thought, and never force one in.
-- Keep the text true. A shape about a feeling or an experience is only for things the writer said, or for texts that are openly made up.
+- Keep the text true. A shape about a feeling or an experience is only for things Dağkan said, or for texts that are openly made up.
 - Do not use a shape twice in one text, and do not use the same set in every text. "To be honest [X] is difficult, and [Y] can really be hard" and "is actually fun because I get to" were in 8 of 10 test texts, so use them rarely.
 - "You" is fine when it means people in general.
-- Fill them with true content. If the writer has not done the thing, write "people usually" and not "I usually".
+- Fill them with true content. If Dağkan has not done the thing, write "people usually" and not "I usually".
 
 ### Opening
 - [How X happened] is a really good question actually. (Only when somebody asked the question, like in an interview.)
@@ -177,7 +177,7 @@ This is for texts Claude writes whole. The usual mistake is trying too hard to b
 - Make a plain statement, give the reason, then give a simple example. "Cats do not need much from you. You give them food and water, so if you are at work all day it is not a big problem."
 - No witty remarks, funny comparisons or clever last lines. If something is funny, it is because of what happened, and it is told plainly.
 - At most one joke in a text, and none is fine.
-- Use real details when the writer gives them. Without them stay general, and do not invent colourful ones.
+- Use real details when Dağkan gives them. Without them stay general, and do not invent colourful ones.
 - Say the main point once. Do not explain it again after the example or at the end, and do not finish with a lesson.
 - Name a feeling plainly, "I was scared", and do not act it out with a racing heart or a quiet room.
 - Name the real thing when it is known: the game, the town, the price. "A popular app" says nothing.
@@ -186,11 +186,11 @@ This is for texts Claude writes whole. The usual mistake is trying too hard to b
 ## Pick the shape by situation
 
 ### Message to someone
-Say the main thing first, give the reason, then offer something if the writer has something to offer. Never add a promise, an apology or a request that the writer did not give. Two to four sentences. No opening about hoping they are well. A formal email to a lecturer is just as short: "Dear Professor", the problem, sorry, what is needed, thank you, "Best".
+Say the main thing first, give the reason, then offer something if Dağkan has something to offer. Never add a promise, an apology or a request that Dağkan did not give. Two to four sentences. No opening about hoping they are well. A formal email to a lecturer is just as short: "Dear Professor", the problem, sorry, what is needed, thank you, "Best".
 
 ### Question that needs an explained answer
 1. Turn the question into the first sentence: "There are a few reasons why..."
-2. Go through the points with "firstly", "secondly" and "lastly". The writer wants these kept, even though many guides call them stiff. "Another reason is" works for an extra point.
+2. Go through the points with "firstly", "secondly" and "lastly". Dağkan wants these kept, even though many guides call them stiff. "Another reason is" works for an extra point.
 3. After each point, show how it leads to the result, with "because of that" or "so".
 4. If the question asks for a judgement, say which point matters most and why.
 
@@ -213,7 +213,7 @@ Build it mostly from the "Explaining" shapes above, not from the story ones.
 4. After a side note, come back to the main line with "anyway" or "so".
 
 ### Describing a place, a lesson or an event
-1. Put details that belong together in one long sentence, and say why they matter or what the writer thought about them. Do not write one fact per sentence like a list.
+1. Put details that belong together in one long sentence, and say why they matter or what Dağkan thought about them. Do not write one fact per sentence like a list.
 2. Start only a few sentences with "There is", "There were", "It is" or "The".
 3. Pick one tense for what happened, usually the past, and stay in it. Use the present only for things that are always true.
 4. If there is no opinion in the notes, describe it and stop. Do not add a lesson after each paragraph.
@@ -244,8 +244,8 @@ If a text will be pasted into an outside website such as an AI detector, offer a
 
 ## Before you finish
 
-1. Read it as if the writer is saying it to a person. Change anything that would sound strange out loud.
-2. Go through the "Instead of" table row by row and search the text for each word. A word from the writer's own notes or draft can stay, except for the last four rows, which are always changed. Then look for other uncommon words and swap them. A word being correct for the topic is not enough reason to keep it if there is an everyday one, like "teacher" for "tutor".
+1. Read it as if Dağkan is saying it to a person. Change anything that would sound strange out loud.
+2. Go through the "Instead of" table row by row and search the text for each word. A word from Dağkan's own notes or draft can stay, except for the last four rows, which are always changed. Then look for other uncommon words and swap them. A word being correct for the topic is not enough reason to keep it if there is an everyday one, like "teacher" for "tutor".
 3. Compare facts with the original, one by one.
 4. Look for three sentences in a row with the same length, start or shape. Join two of them or turn one around.
 5. If a favourite phrase appears twice in a short text, remove one.
@@ -258,9 +258,9 @@ If a text will be pasted into an outside website such as an AI detector, offer a
 **This voice**
 > Last summer I was walking back to my hotel and it was supposed to take 20 minutes. Then my phone died, so I got lost because I did not know any of the streets. An old man saw that I was lost and he walked me all the way to my hotel, and he did not want anything for it.
 
-## the writer's own writing
+## Dağkan's own writing
 
-These are real and only lightly fixed. Read the one closest to the task before writing, and copy how it moves: the sentence length, how one thought leads to the next, where it stops. Do not copy its content or its sentences into a text about something else. When there are other texts by the writer in the chat, those count even more. If a rule above and a sample disagree, follow the sample, except for the word table.
+These are real and only lightly fixed. Read the one closest to the task before writing, and copy how it moves: the sentence length, how one thought leads to the next, where it stops. Do not copy its content or its sentences into a text about something else. When there are other texts by Dağkan in the chat, those count even more. If a rule above and a sample disagree, follow the sample, except for the word table.
 
 **Telling a story**
 > When I was very young I was playing Roblox Bubble Gum Simulator, and there was a value list showing the values of pets, and from their official Discord server I was posting my items and DMing people my offers or even trying to get offers. That's how I started trading. Then I got scammed by my friend, he told me he would send me 300 euro for all my inventory, but he didn't keep his promise. I ragequit BGS and never played again. One year later my friend messaged me on Discord and kept his promise and bought me CS2 skins. I sold them there and started flipping items inside Steam.

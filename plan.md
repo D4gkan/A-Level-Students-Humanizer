@@ -6,11 +6,11 @@ Started 26 December 2026. Research behind it is in `research.md`. Every change g
 
 ## Goal
 
-Build a skill called `human` that makes Claude write the way the writer writes, first for work inside this project and later anywhere else it is useful.
+Build a skill called `human` that makes Claude write the way Dağkan writes, first for work inside this project and later anywhere else it is useful.
 
 It works when two things are true:
 
-1. The writer reads a new text and would send it with few or no edits.
+1. Dağkan reads a new text and would send it with few or no edits.
 2. The text keeps all the facts. Sounding better never excuses changing what was said.
 
 AI detector scores are a side measurement. They are useful for spotting problems, but they are not the target, for the reasons below.
@@ -31,10 +31,10 @@ How AI writing gets spotted, how Turnitin and GPTZero work, what the GitHub proj
 ### 2. Ten sample texts (written, in `samples.md`)
 Ten texts in deliberately typical AI style. Each one is a different kind of writing, so we can see what stays the same in your voice and what changes with the situation.
 
-### 3. Your first pass: make them human (the writer, done)
+### 3. Your first pass: make them human (Dağkan, done)
 Rewrite each one so it sounds like a person wrote it. This shows which words you throw out and what you replace them with.
 
-### 4. Your second pass: make them yours (the writer, done)
+### 4. Your second pass: make them yours (Dağkan, done)
 Edit your first pass until it sounds like you in particular. Keep both versions, because the difference between them is what separates "human" from "you".
 
 For both passes, please don't use another AI tool or a grammar corrector, and don't fix typos on purpose. Those would hide the patterns we are looking for.
@@ -84,7 +84,7 @@ Each round:
 
 The tests use new topics, because all ten samples have now been used for the voice profile.
 
-**Update after the detector check:** the tests now start from rough drafts the writer writes, because that is what worked. Claude fixes them lightly and the writer marks the result.
+**Update after the detector check:** the tests now start from rough drafts Dağkan writes, because that is what worked. Claude fixes them lightly and Dağkan marks the result.
 
 **We call it version 1.0 when** three new drafts in a row are marked "me" after the edit, with no lost facts.
 

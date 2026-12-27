@@ -1,6 +1,6 @@
 # Your detector reports, sentence by sentence
 
-Everything the writer sent from the detector on 26 December 2026. All of these sentences were written by Claude. "No explanation" means the detector marked the sentence without a reason. The reasons are shortened to the words or features they point at.
+Everything Dağkan sent from the detector on 26 December 2026. All of these sentences were written by Claude. "No explanation" means the detector marked the sentence without a reason. The reasons are shortened to the words or features they point at.
 
 The detector says itself: "These patterns are not directly tied to the AI score. They help recognize how AI writes."
 

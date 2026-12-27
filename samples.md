@@ -26,7 +26,7 @@ Hello, I hope that you are all well and enjoying a your week. Unfortunately I ha
 
 Subject: Request for Extension on Project Deadline
 
-Dear [Recipient],
+Dear Ms. Carter,
 
 I hope this email finds you well. I am writing to respectfully request a brief extension on the project currently due this Friday. Over the past week, I have encountered several unforeseen challenges that have significantly impacted my progress, including a technical issue that resulted in the loss of a substantial portion of my work. While I have made considerable strides in recovering the material, I believe that an additional three days would enable me to deliver a final product that truly reflects the quality you expect. I fully understand the importance of deadlines and take complete responsibility for this situation. Please let me know if this would be feasible, or if you require any additional information.
 
@@ -37,7 +37,7 @@ Best regards,
 **Pass 1:**
 Subject: Request for Extension on Project Deadline
 
-Dear [Recipient],
+Dear Ms. Carter,
 
 I hope all is well. I am contacting you to ask for an extension regarding a project which is due this Friday. During the last week I have faced a number of problems – one of which caused me to lose much of my work. Although I have worked hard to re-obtain my work, I feel that if I was given a further 3 days then I could produce a suitable and appropriate piece of work for you. Once again I recognise the importance of meeting set deadlines and accept full responsibility for this matter. Could you please advise whether you think that this is possible (and if further information is required from me)?
 
@@ -49,7 +49,7 @@ Kind wishes,
 **Pass 2:**
 Subject: Request for Extension on Project Deadline
 
-Dear [Recipient],
+Dear Ms. Carter,
 
 I hope everything is okay. I am emailing you to ask for an extension for the project which is due this Friday. During the last week I have faced some problems, which caused me to lose much of my work. Although I have worked hard to recover my work, I feel that if I was given 3 more days then I could provide a more suitable and appropriate piece of work for you. Once again I understand the importance of meeting set deadlines and accept full responsibility for this matter. Could you please advise whether you think that this is possible (and if further information is required from me)?
 

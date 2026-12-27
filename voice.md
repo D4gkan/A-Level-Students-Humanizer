@@ -1,4 +1,4 @@
-# the writer's voice, for skill 1.2
+# Dağkan's voice, for skill 1.2
 
 26 December 2026. This is a draft to correct, not a finished profile.
 

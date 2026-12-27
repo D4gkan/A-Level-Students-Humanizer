@@ -11,7 +11,7 @@ from pathlib import Path
 
 RANK = {w: i for i, w in enumerate(
     (Path(__file__).parent / "spoken-words.txt").read_text().split(), 1)}
-# Common signposts in structured answers.
+# Words Dağkan uses himself, even though they are rare in speech.
 ALLOWED = {"firstly", "secondly", "lastly", "etc"}
 
 

@@ -1,6 +1,6 @@
-# the writer's sentence shapes
+# Dağkan's sentence shapes
 
-Taken from the interview, the "about myself" draft and the homework answer. The words in brackets change, the rest stays close to how the writer wrote it.
+Taken from the interview, the "about myself" draft and the homework answer. The words in brackets change, the rest stays close to how Dağkan wrote it.
 
 **Status (26 December 2026):** of 17 texts over 300 words that follow the shapes closely, 10 were read as human, 2 partly human and 5 were 100% AI. Short texts mostly failed. Details are in `log.md`.
 
@@ -87,4 +87,4 @@ Taken from the interview, the "about myself" draft and the homework answer. The 
 ## How to use them
 - Choose shapes that fit the thought. Do not force one in.
 - Never use the same shape twice in a text, and do not use the same set in every text.
-- Fill them with true content. The shape is the writer's, the facts still have to be right.
+- Fill them with true content. The shape is Dağkan's, the facts still have to be right.

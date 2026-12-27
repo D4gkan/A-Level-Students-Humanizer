@@ -65,19 +65,19 @@ In the study, five experienced people judging together got 299 of 300 articles r
 
 So removing AI words fixes only part of it.
 
-## What the writer's detector reports say
+## What Dağkan's detector reports say
 
-All the reported sentences, with their labels, are in `detector-reports.md`: 77 entries, all of them from texts Claude wrote. We counted rough versions of the same signs in 4 texts of the writer's own writing that passed and 15 texts from Claude that were 100% AI. The counts come from a simple script, so they are close and not exact.
+All the reported sentences, with their labels, are in `detector-reports.md`: 77 entries, all of them from texts Claude wrote. We counted rough versions of the same signs in 4 texts of Dağkan's own writing that passed and 15 texts from Claude that were 100% AI. The counts come from a simple script, so they are close and not exact.
 
-| Label | Times reported | In the writer's own texts that passed | In Claude's texts that failed | Useful as a rule? |
+| Label | Times reported | In Dağkan's own texts that passed | In Claude's texts that failed | Useful as a rule? |
 |---|---|---|---|---|
-| Formulaic Flow (linking words) | 42 | 83% of sentences | 86% of sentences | No, it is how the writer writes |
+| Formulaic Flow (linking words) | 42 | 83% of sentences | 86% of sentences | No, it is how Dağkan writes |
 | Run-On Sentences | 12 | 29% of sentences | 36% of sentences | No, it is close |
 | Utilitarian Vocabulary (very common words) | 10 | 74% of words | 84% of words | Maybe, see below |
 | Rigid Guidance (you, your, should) | 4 | 2% of sentences | 15% of sentences | No, texts 7 and 8 had none and still failed |
 | Everything in threes (long chains) | 1 | 45% of sentences | 41% of sentences | No |
 
-**About very common words:** Claude's texts use simpler words than the writer does. The writer writes words like "constantly", "effectively", "implementing" and "gradually". But pattern text 3 passed two times with very simple words, so this does not decide the score alone. It is a good reason not to write simpler than the writer.
+**About very common words:** Claude's texts use simpler words than Dağkan does. Dağkan writes words like "constantly", "effectively", "implementing" and "gradually". But pattern text 3 passed two times with very simple words, so this does not decide the score alone. It is a good reason not to write simpler than Dağkan.
 
 The detector also says that these patterns are not directly tied to the score.
 

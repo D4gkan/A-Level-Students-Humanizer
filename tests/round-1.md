@@ -37,3 +37,4 @@ There are a few reasons why students leave their homework until the last day. Th
 Let me talk about why I don't trust bus apps anymore. I had a job interview at 10, and the app said the bus was coming at 9:15, so I was at the stop at 9 because I am a responsible person. 9:15 came and there was no bus, the app said 2 minutes, and ten minutes later it still said 2 minutes. At this point a normal person would call a taxi, but I had already waited 25 minutes and I wasn't going to let the bus win. Then the app told me that the bus had arrived. I was looking at the road and there was nothing there, so apparently it was an invisible bus. I ran all the way, I got there at 10:05 and I could barely breathe, and the man at the door told me that my interview was tomorrow. So this is the story of why I don't trust bus apps, even though to be honest the bus was not the biggest problem that day.
 
 **Mark:**
+
